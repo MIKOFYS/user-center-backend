@@ -1,8 +1,8 @@
 spring:
   datasource:
-   driver-class-name: com.mysql.jdbc.Driver
+   driver-class-name: com.mysql.cj.jdbc.Driver
    url: jdbc:mysql://101.132.148.56:3306/user_center
-   username: root
+   username: user_center
    password: 291210
   # session失效时间
   session:
